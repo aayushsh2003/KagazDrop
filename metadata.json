@@ -1,0 +1,6 @@
+{
+  "name": "CopyDesk",
+  "description": "QR-to-Print shop queue dashboard, mobile document upload flow, printable counter QR standee, live pickup tracker, and pricing configuration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
